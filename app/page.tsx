@@ -1,4 +1,7 @@
+import dynamic from "next/dynamic";
 import CorrespondenceTable from "./components/CorrespondenceTable";
+
+const GraphVisualization = dynamic(() => import("./components/GraphVisualization"))
 
 export default function Home() {
   return (
@@ -17,6 +20,7 @@ export default function Home() {
             <h2>
               This is where the graph will go
             </h2>
+            <GraphVisualization/>
           </div>
           <div className="table">
             <h2>This is where the table will go.</h2>
