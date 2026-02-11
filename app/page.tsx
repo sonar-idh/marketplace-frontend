@@ -1,3 +1,5 @@
+import CorrespondenceTable from "./components/CorrespondenceTable";
+
 export default function Home() {
   return (
     <>
@@ -18,6 +20,7 @@ export default function Home() {
           </div>
           <div className="table">
             <h2>This is where the table will go.</h2>
+            <CorrespondenceTable/>
           </div>
         </div>
       </main>
