@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import 'bootstrap/dist/css/bootstrap.css';
 import './globals.css'
-import BootstrapClient from "./components/BootstrapClient";
+import BootstrapClient from "../components/BootstrapClient";
 
 export const metadata: Metadata = {
   title: "SoNAR-Frontend MVP",

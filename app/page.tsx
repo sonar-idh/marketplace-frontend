@@ -1,12 +1,12 @@
 import dynamic from "next/dynamic";
-import CorrespondenceTable from "./components/CorrespondenceTable";
+import CorrespondenceTable from "../components/CorrespondenceTable";
 
-const GraphVisualization = dynamic(() => import("./components/GraphVisualization"))
+const GraphVisualization = dynamic(() => import("../components/GraphVisualization"))
 
 export default function Home() {
   return (
     <>
-      <header className="navbar bg--body-tertiary">
+      <header className="navbar bg-body-tertiary">
         <nav className="container">
             <div>
               <a className="navbar-brand" href="/#">Sonar MVP</a>

@@ -17,7 +17,7 @@ export default function GraphVisualization() {
       graph.addEdge("1", "2", { size: 5, color: "purple" });
       setSigmaInstance(new Sigma(graph, graphRef.current))
     }
-  }, [])
+  }, [graphRef.current])
 
   return (
     <div
